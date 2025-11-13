@@ -1,0 +1,19 @@
+﻿import type { NextConfig } from "next";
+
+const nextConfig: NextConfig = {
+  /* config options here */
+  
+  // Enable Turbopack (Next.js 16 default)
+  turbopack: {
+    // Empty config to silence the warning
+    // Socket.io works fine without special Turbopack config
+  },
+  
+  experimental: {
+    serverActions: {
+      bodySizeLimit: '2mb',
+    },
+  },
+};
+
+export default nextConfig;

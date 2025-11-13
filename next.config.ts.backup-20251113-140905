@@ -1,0 +1,22 @@
+﻿import type { NextConfig } from "next";
+
+const nextConfig: NextConfig = {
+  /* config options here */
+  experimental: {
+    serverActions: {
+      bodySizeLimit: '2mb',
+    },
+  },
+  // Enable WebSocket support for Socket.io
+  webpack: (config, { isServer }) => {
+    if (isServer) {
+      config.externals.push({
+        'socket.io': 'commonjs socket.io',
+        'socket.io-client': 'commonjs socket.io-client',
+      });
+    }
+    return config;
+  },
+};
+
+export default nextConfig;

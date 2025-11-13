@@ -1,0 +1,17 @@
+# Install these packages:
+npm install mongoose bcryptjs jose
+npm install -D @types/bcryptjs
+
+# For chat functionality (Socket.io):
+npm install socket.io socket.io-client
+
+# For PDF generation:
+npm install jspdf jspdf-autotable
+
+# For payment gateway (Razorpay example):
+npm install razorpay
+
+# UI Libraries (optional but recommended):
+npm install @radix-ui/react-dialog @radix-ui/react-select
+npm install lucide-react
+npm install clsx tailwind-merge
